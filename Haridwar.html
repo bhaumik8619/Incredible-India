@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haridwar - Incredible India</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <style>
+        /* Reset and base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+            background: url("https://upload.wikimedia.org/wikipedia/commons/6/65/Haridwar_Ghat.JPG") no-repeat center center fixed;
+            background-size: cover;
+            display: flex;
+            flex-direction: column;
+            margin: 0; 
+            padding: 0;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-text {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: #FF9933;
+        }
+
+        .logo-text span {
+            color: #138808;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 2rem;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #FF9933;
+        }
+
+        /* Main Content Styles */
+        .haridwar-content {
+            padding: 5rem 10%;
+            background-color: #fff;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #FF9933;
+            font-size: 2.2rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: #138808;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .content-text h3 {
+            color: #138808;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .content-text p, .content-text ul {
+            margin-bottom: 1rem;
+        }
+
+        .content-text ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+
+        .content-image img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 10px;
+            object-fit: cover;
+            height: 200px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #FF9933;
+            color: white;
+            padding: 0.8rem 2rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #e68a2e;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 3rem 10% 2rem;
+            text-align: center;
+        }
+
+        .copyright {
+            padding-top: 2rem;
+            border-top: 1px solid #555;
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .nav-container {
+                flex-direction: column;
+                padding: 1rem 5%;
+            }
+            
+            nav ul {
+                margin-top: 1rem;
+            }
+            
+            nav ul li {
+                margin-left: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            nav ul li {
+                margin: 0.5rem;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <h1 class="logo-text">Incredible <span>India</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#destinations">Destinations</a></li>
+                    <li><a href="index.html#culture">Culture</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Haridwar Details Section -->
+    <section class="haridwar-content">
+        <h2 class="section-title">Haridwar</h2>
+        <div class="content-grid">
+            <div class="content-text">
+                <h3>Introduction</h3>
+                <p>Haridwar, located in Uttarakhand along the banks of the holy Ganges, is one of India’s seven holiest cities. Known for its ghats, temples, and spiritual significance, Haridwar attracts pilgrims from all over the world. It is a major center for Hindu worship, especially during festivals like Kumbh Mela.</p>
+                
+                <h3>Highlights</h3>
+                <ul>
+                    <li><strong>Har Ki Pauri:</strong> Famous ghat where pilgrims take a holy dip in the Ganges.</li>
+                    <li><strong>Temples:</strong> Mansa Devi, Chandi Devi, and Maya Devi temples are popular.</li>
+                    <li><strong>Kumbh Mela:</strong> One of the world’s largest religious gatherings.</li>
+                    <li><strong>Evening Aarti:</strong> A mesmerizing ritual at Har Ki Pauri.</li>
+                    <li><strong>Ghats:</strong> Scenic steps along the river for rituals and ceremonies.</li>
+                </ul>
+
+                <h3>Activities</h3>
+                <p>Visitors can enjoy:</p>
+                <ul>
+                    <li>Taking a holy dip at Har Ki Pauri.</li>
+                    <li>Attending the Ganga Aarti in the evening.</li>
+                    <li>Exploring ancient temples and ashrams.</li>
+                    <li>Walking along the ghats and riverfront.</li>
+                    <li>Shopping for religious souvenirs and local handicrafts.</li>
+                </ul>
+
+                <h3>Best Time to Visit</h3>
+                <p>The best time to visit Haridwar is from <strong>March to June</strong> and <strong>September to November</strong>, avoiding the monsoon season.</p>
+
+                <h3>Getting There</h3>
+                <ul>
+                    <li><strong>By Air:</strong> Jolly Grant Airport in Dehradun is about 35 km away.</li>
+                    <li><strong>By Train:</strong> Haridwar Railway Station is well connected to major cities.</li>
+                    <li><strong>By Road:</strong> Accessible via buses, taxis, and private vehicles from Delhi and Dehradun.</li>
+                </ul>
+
+                <h3>Travel Tips</h3>
+                <ul>
+                    <li>Wear comfortable clothes and shoes for temple visits.</li>
+                    <li>Respect local religious customs.</li>
+                    <li>Visit the ghats early morning or evening for the best experience.</li>
+                    <li>Stay hydrated and carry sunscreen.</li>
+                </ul>
+
+                <h3>Interesting Facts</h3>
+                <ul>
+                    <li>Haridwar means "Gateway to God".</li>
+                    <li>The city is a major center for yoga and meditation retreats.</li>
+                    <li>Kumbh Mela in Haridwar is held every 12 years and attracts millions.</li>
+                    <li>Haridwar is one of the four sites where drops of Amrit (nectar of immortality) are believed to have fallen during Samudra Manthan.</li>
+                </ul>
+
+                <a href="https://uttarakhandtourism.gov.in/destination/haridwar" target="_blank" class="btn">Official Website</a>
+            </div>
+             <div class="content-image">
+                <img src="./images/HARIDWAR.jpg" alt="Haridwar Ghats">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="copyright">
+            <p>© 2025 Incredible India. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="./theme.js"></script>
+</body>
+</html>

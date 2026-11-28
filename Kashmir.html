@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kashmir - Incredible India</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <style>
+        /* Reset and base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-text {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: #FF9933;
+        }
+
+        .logo-text span {
+            color: #138808;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 2rem;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #FF9933;
+        }
+
+        /* Main Content Styles */
+        .kashmir-content {
+            padding: 5rem 10%;
+            background-color: #fff;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #FF9933;
+            font-size: 2.2rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: #138808;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .content-text h3 {
+            color: #138808;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .content-text p, .content-text ul {
+            margin-bottom: 1rem;
+        }
+
+        .content-text ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+
+        .content-image img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #FF9933;
+            color: white;
+            padding: 0.8rem 2rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s;
+            margin-right: 10px;
+        }
+
+        .btn:hover {
+            background-color: #e68a2e;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 3rem 10% 2rem;
+            text-align: center;
+        }
+
+        .copyright {
+            padding-top: 2rem;
+            border-top: 1px solid #555;
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .nav-container {
+                flex-direction: column;
+                padding: 1rem 5%;
+            }
+            
+            nav ul {
+                margin-top: 1rem;
+            }
+            
+            nav ul li {
+                margin-left: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            nav ul li {
+                margin: 0.5rem;
+            }
+        }
+
+        .content-image img[alt]:not([src]) {
+            background-color: #ccc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+            color: #333;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <h1 class="logo-text">Incredible <span>India</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#destinations">Destinations</a></li>
+                    <li><a href="index.html#culture">Culture</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Kashmir Details Section -->
+    <section class="kashmir-content">
+        <h2 class="section-title">Kashmir</h2>
+        <div class="content-grid">
+            <div class="content-text">
+                <h3>Overview</h3>
+                <p>Kashmir, often called "Paradise on Earth," is a northern Indian region famous for its stunning landscapes, snow-capped mountains, pristine lakes, and lush valleys. It is a major tourist destination for nature lovers, adventure seekers, and cultural enthusiasts.</p>
+                
+                <h3>Cultural & Historical Significance</h3>
+                <p>Kashmir has a rich heritage influenced by Hinduism, Buddhism, and Islam. Srinagar’s houseboats, Mughal gardens, and Shikara rides on Dal Lake offer a glimpse into its royal past and unique lifestyle.</p>
+                
+                <h3>Visiting Information</h3>
+                <p><strong>Location:</strong> Jammu & Kashmir, India</p>
+                <p><strong>Best Time to Visit:</strong> March to October for pleasant weather and snow in winter</p>
+                <p><strong>Getting There:</strong></p>
+                <ul>
+                    <li><strong>By Air:</strong> Srinagar International Airport connects to major Indian cities.</li>
+                    <li><strong>By Train:</strong> Jammu Tawi Railway Station, then road transport to Srinagar.</li>
+                    <li><strong>By Road:</strong> Well-connected roads from Jammu and other nearby towns.</li>
+                </ul>
+                
+                <h3>Interesting Facts</h3>
+                <ul>
+                    <li>Kashmir is famous for Pashmina shawls and saffron cultivation.</li>
+                    <li>Houseboats on Dal Lake are unique floating accommodations.</li>
+                    <li>The region attracts tourists for trekking, skiing, and river rafting.</li>
+                </ul>
+                
+                <h3>Conservation Efforts</h3>
+                <p>Efforts focus on preserving natural beauty, wildlife, and cultural heritage. Eco-tourism and responsible travel are encouraged to maintain the fragile environment.</p>
+                
+                <a href="https://www.jktourism.org/" target="_blank" class="btn">Official Website</a>
+                <a href="https://www.incredibleindia.org/content/incredible-india-v2/en/destinations/kashmir.html" target="_blank" class="btn">Book Tickets</a>
+            </div>
+            <div class="content-image">
+                <img src="./images/KASHMEER VALLEY.jpg" alt="Kashmir Valley">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="copyright">
+            <p>© 2025 Incredible India. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="./theme.js"></script>
+</body>
+</html>

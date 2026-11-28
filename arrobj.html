@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="show()">show all</button>
+    <button onclick="showyearbuild()">show year build</button>
+    <button onclick="addindex()">add index</button>
+    <button onclick="deleteindex()">delete index</button>
+    <script>
+        var monuments = [
+            {
+                name:"Taj Mahel", 
+                State:"UP", 
+                yearbuild: 1653
+            },
+            {
+                name:"Red Fort", 
+                State:"Delhi", 
+                yearbuild: 1648
+            },
+            {
+                name:"Qutub Minar", 
+                State:"Delhi", 
+                yearbuild: 1193
+            },
+            {
+                name:"India Gate", 
+                State:"Delhi", 
+                yearbuild: 1931
+            }
+        ];
+        function show() {
+            for(let i = 0; i < monuments.length; i++) {
+                document.write(monuments[i].name + "<br>");
+                document.write(monuments[i].State + "<br>");
+                document.write(monuments[i].yearbuild + "<br><br>");
+            }
+        }
+
+        function showyearbuild(){
+            for(let i = 0;i<monuments.length;i++){
+                if(monuments[i].yearbuild < 1600){
+                    document.write(monuments[i].yearbuild + "<br><br>");
+                }
+            }
+        }
+
+        function addindex(){
+            monuments[3] = {
+                name: "Gateway of India",
+                State: "Maharashtra",
+                yearbuild: 1924
+            };
+            show();
+        }
+
+        function deleteindex(){
+            //delete 1 monument at index 3 and add 2 monuments
+            monuments.splice(4,1,{name:"Dubai", State:"dubai", yearbuild:1900})
+        }
+    </script>
+    
+</body>
+</html>

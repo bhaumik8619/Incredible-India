@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qutub Minar - Incredible India</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <style>
+        /* Reset and base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+            background: url("https://upload.wikimedia.org/wikipedia/commons/4/44/Qutub_Minar_in_New_Delhi.jpg") no-repeat center center fixed;
+            background-size: cover;
+            display: flex;
+            flex-direction: column;
+            margin: 0; 
+            padding: 0;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-text {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: #FF9933;
+        }
+
+        .logo-text span {
+            color: #138808;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 2rem;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #FF9933;
+        }
+
+        /* Main Content Styles */
+        .qutub-content {
+            padding: 5rem 10%;
+            background-color: #fff;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #FF9933;
+            font-size: 2.2rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: #138808;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .content-text h3 {
+            color: #138808;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .content-text p, .content-text ul {
+            margin-bottom: 1rem;
+        }
+
+        .content-text ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+
+        .content-image img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 10px;
+            object-fit: cover;
+            height: 200px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #FF9933;
+            color: white;
+            padding: 0.8rem 2rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #e68a2e;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 3rem 10% 2rem;
+            text-align: center;
+        }
+
+        .copyright {
+            padding-top: 2rem;
+            border-top: 1px solid #555;
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .nav-container {
+                flex-direction: column;
+                padding: 1rem 5%;
+            }
+            
+            nav ul {
+                margin-top: 1rem;
+            }
+            
+            nav ul li {
+                margin-left: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            nav ul li {
+                margin: 0.5rem;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <h1 class="logo-text">Incredible <span>India</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#destinations">Destinations</a></li>
+                    <li><a href="index.html#culture">Culture</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Qutub Minar Details Section -->
+    <section class="qutub-content">
+        <h2 class="section-title">Qutub Minar</h2>
+        <div class="content-grid">
+            <div class="content-text">
+                <h3>Introduction</h3>
+                <p>The Qutub Minar, located in Delhi, is the tallest brick minaret in the world, standing at 73 meters. Built in 1193 by Qutb-ud-din Aibak, this UNESCO World Heritage Site is an architectural marvel showcasing Indo-Islamic design. It symbolizes the beginning of Muslim rule in India and attracts millions of visitors each year.</p>
+                
+                <h3>Highlights</h3>
+                <ul>
+                    <li><strong>Height:</strong> 73 meters with five distinct storeys.</li>
+                    <li><strong>Architecture:</strong> Red sandstone and marble with intricate carvings and inscriptions.</li>
+                    <li><strong>Iron Pillar:</strong> Located in the Qutub complex, famous for rust resistance.</li>
+                    <li><strong>UNESCO World Heritage:</strong> Recognized for historical and cultural significance.</li>
+                    <li><strong>Tourist Attraction:</strong> Popular among history enthusiasts and photographers.</li>
+                </ul>
+
+                <h3>Activities</h3>
+                <p>Visitors can enjoy:</p>
+                <ul>
+                    <li>Exploring the Qutub complex and its monuments.</li>
+                    <li>Photography of the minaret and surrounding gardens.</li>
+                    <li>Learning about Indo-Islamic architecture and history.</li>
+                    <li>Visiting nearby attractions like Alai Darwaza and Quwwat-ul-Islam Mosque.</li>
+                </ul>
+
+                <h3>Best Time to Visit</h3>
+                <p>The best time to visit Qutub Minar is from <strong>October to March</strong>, when the weather in Delhi is pleasant for sightseeing.</p>
+
+                <h3>Getting There</h3>
+                <ul>
+                    <li><strong>By Air:</strong> Indira Gandhi International Airport is 17 km away.</li>
+                    <li><strong>By Metro:</strong> Closest station is Qutub Minar Metro Station.</li>
+                    <li><strong>By Road:</strong> Easily accessible via taxis, buses, or rental vehicles from Delhi city center.</li>
+                </ul>
+
+                <h3>Travel Tips</h3>
+                <ul>
+                    <li>Wear comfortable walking shoes for exploring the complex.</li>
+                    <li>Carry water and sunscreen, especially in summer months.</li>
+                    <li>Respect the heritage site rules and avoid touching carvings.</li>
+                    <li>Hire a guide to understand historical significance in detail.</li>
+                </ul>
+
+                <h3>Interesting Facts</h3>
+                <ul>
+                    <li>The Qutub Minar was damaged multiple times by earthquakes and restored.</li>
+                    <li>The minaret has inscriptions in Arabic and Nagari scripts.</li>
+                    <li>The Iron Pillar, located nearby, is over 1600 years old and remarkably rust-free.</li>
+                    <li>Qutub Minar is a prime example of early Indo-Islamic architecture in India.</li>
+                </ul>
+
+                <a href="https://delhitourism.gov.in/delhitourism/tourist_place/qutub_minar.jsp" target="_blank" class="btn">Official Website</a>
+            </div>
+             <div class="content-image">
+                <img src="./images/QUTUB MINAR.jpg" alt="Qutub Minar in Delhi">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="copyright">
+            <p>© 2025 Incredible India. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="./theme.js"></script>
+</body>
+</html>

@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taj Mahal - Incredible India</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <style>
+        /* Reset and base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            width: 50px;
+            margin-right: 10px;
+        }
+
+        .logo-text {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: #FF9933;
+        }
+
+        .logo-text span {
+            color: #138808;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 2rem;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #FF9933;
+        }
+
+        /* Main Content Styles */
+        .taj-mahal-content {
+            padding: 5rem 10%;
+            background-color: #fff;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #FF9933;
+            font-size: 2.2rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: #138808;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .content-text h3 {
+            color: #138808;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .content-text p, .content-text ul {
+            margin-bottom: 1rem;
+        }
+
+        .content-text ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+
+        .content-image img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 10px;
+            object-fit: cover;
+            height: 200px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #FF9933;
+            color: white;
+            padding: 0.8rem 2rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #e68a2e;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 3rem 10% 2rem;
+            text-align: center;
+        }
+
+        .copyright {
+            padding-top: 2rem;
+            border-top: 1px solid #555;
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .nav-container {
+                flex-direction: column;
+                padding: 1rem 5%;
+            }
+            
+            nav ul {
+                margin-top: 1rem;
+            }
+            
+            nav ul li {
+                margin-left: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            nav ul li {
+                margin: 0.5rem;
+            }
+        }
+
+        /* Fallback for Images */
+        .content-image img[alt]:not([src]), .gallery img[alt]:not([src]) {
+            background-color: #ccc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+            color: #333;
+            text-align: center;
+        }
+
+        .slideshow-container {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(255, 153, 51, 0.3);
+}
+
+.slide {
+  display: none;
+  position: relative;
+}
+
+.slide img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.slide p {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  padding: 0.6rem 1.2rem;
+  border-radius: 30px;
+  font-size: 1rem;
+}
+
+/* Fade animation */
+.fade {
+  animation: fadeEffect 1.5s ease-in-out;
+}
+
+@keyframes fadeEffect {
+  from {opacity: 0.3;}
+  to {opacity: 1;}
+}
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <!-- <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8173fe08-95e7-430b-81e7-c2eb6e273a61.png" 
+                     alt="Incredible India logo featuring the Ashoka Chakra" 
+                     onerror="this.src='https://via.placeholder.com/50x50?text=Logo';"> -->
+                <h1 class="logo-text">Incredible <span>India</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#destinations">Destinations</a></li>
+                    <li><a href="index.html#culture">Culture</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Taj Mahal Details Section -->
+    <section class="taj-mahal-content">
+        <h2 class="section-title">Taj Mahal, Agra</h2>
+        <div class="content-grid">
+            <div class="content-text">
+                <h3>History</h3>
+                <p>The Taj Mahal, a UNESCO World Heritage Site, was commissioned by Mughal Emperor Shah Jahan in 1632 to honor his wife Mumtaz Mahal, who died during the birth of their 14th child. Construction began in 1632 and was completed in 1653, employing over 20,000 artisans and architects, including Ustad Ahmad Lahauri. This iconic mausoleum, often called a "teardrop on the cheek of time," is one of the Seven Wonders of the Modern World and a symbol of eternal love.</p>
+                <p>The Taj Mahal’s construction was a monumental feat, with materials sourced from across India and Asia, including white marble from Rajasthan and precious stones from Persia and Afghanistan. It stands as a testament to the Mughal Empire’s wealth and architectural prowess during Shah Jahan’s reign.</p>
+                
+                <h3>Architecture</h3>
+                <p>The Taj Mahal is a pinnacle of Mughal architecture, blending Persian, Indian, and Islamic styles. Its central feature is the 40-meter-high white marble dome, surrounded by four slender minarets that lean slightly outward to protect the main structure in case of collapse. The symmetrical design includes:</p>
+                <ul>
+                    <li><strong>Pietra Dura:</strong> Intricate inlay work with semi-precious stones like jade, lapis lazuli, and turquoise, forming floral and geometric patterns.</li>
+                    <li><strong>Iwan:</strong> A grand arched entrance framed by intricate calligraphy of Quranic verses.</li>
+                    <li><strong>Charbagh Garden:</strong> A Persian-style quadrilateral garden layout with a central reflecting pool, symbolizing paradise.</li>
+                    <li><strong>Red Sandstone Structures:</strong> The mosque and guest house on either side, made of red sandstone, complement the white marble mausoleum.</li>
+                </ul>
+                <p>The use of light and shadow, especially at sunrise and sunset, enhances the monument’s ethereal beauty.</p>
+                
+                <h3>Cultural Significance</h3>
+                <p>The Taj Mahal transcends its role as a tomb, embodying India’s rich cultural heritage. It represents the pinnacle of Mughal art and architecture and has inspired poets, artists, and travelers worldwide. Its universal appeal as a symbol of love makes it a must-visit for tourists and a source of national pride. The monument also hosts cultural events, such as the Taj Mahotsav, a festival celebrating Agra’s heritage with music, dance, and crafts.</p>
+                
+                <h3>Visiting Information</h3>
+                <p><strong>Location:</strong> Dharmapuri, Forest Colony, Tajganj, Agra, Uttar Pradesh, India</p>
+                <p><strong>Timings:</strong> Open daily from sunrise to sunset (6:00 AM to 6:30 PM approx.), except Fridays (closed for prayers).</p>
+                <p><strong>Entry Fees:</strong></p>
+                <ul>
+                    <li>Indian Citizens: ₹50</li>
+                    <li>SAARC/BIMSTEC Citizens: ₹540</li>
+                    <li>Foreigners: ₹1100</li>
+                    <li>Additional fee for mausoleum entry: ₹200 (all categories)</li>
+                </ul>
+                <p><strong>Best Time to Visit:</strong> October to March for cooler weather and clear skies, especially early morning for sunrise views.</p>
+                <p><strong>Getting There:</strong></p>
+                <ul>
+                    <li><strong>By Air:</strong> Agra Airport (12 km away) has flights from major Indian cities.</li>
+                    <li><strong>By Train:</strong> Agra Cantt Railway Station is well-connected to Delhi, Jaipur, and other cities.</li>
+                    <li><strong>By Road:</strong> Buses and taxis from Delhi (approx. 230 km via Yamuna Expressway).</li>
+                </ul>
+                <p><strong>Nearby Attractions:</strong> Agra Fort (2.5 km), Itimad-ud-Daulah’s Tomb (6 km), Mehtab Bagh (1 km for Taj Mahal views).</p>
+                <p><strong>Accessibility:</strong> Wheelchair access available; contact the ticket counter for assistance.</p>
+                <p><strong>Tips:</strong></p>
+                <ul>
+                    <li>Arrive early to avoid crowds and enjoy sunrise views.</li>
+                    <li>Hire a certified guide for detailed historical insights.</li>
+                    <li>Wear comfortable shoes and carry water, as the complex involves walking.</li>
+                    <li>Photography is allowed, but tripods require permission.</li>
+                </ul>
+                
+                <h3>Interesting Facts</h3>
+                <ul>
+                    <li>The Taj Mahal changes color depending on the time of day, appearing pinkish at dawn, milky white during the day, and golden under moonlight.</li>
+                    <li>Over 1,000 elephants were used to transport materials during construction.</li>
+                    <li>The minarets are tilted slightly outward to prevent them from falling onto the tomb in case of an earthquake.</li>
+                    <li>Shah Jahan was later imprisoned by his son Aurangzeb in Agra Fort, from where he could see the Taj Mahal.</li>
+                </ul>
+                
+                <h3>Conservation Efforts</h3>
+                <p>The Archaeological Survey of India (ASI) oversees the Taj Mahal’s preservation, addressing issues like marble discoloration due to pollution. Recent efforts include:</p>
+                <ul>
+                    <li>Mudpack therapy to clean the marble surface.</li>
+                    <li>Restrictions on nearby industrial activities to reduce air pollution.</li>
+                    <li>Regular maintenance of the gardens and water channels.</li>
+                </ul>
+                <p>Visitors are encouraged to follow guidelines, such as avoiding food and smoking, to help preserve this monument.</p>
+                
+                <a href="https://www.tajmahal.gov.in/" target="_blank" class="btn">Official Website</a>
+                <a href="https://www.asiagracircle.in/" target="_blank" class="btn">Book Tickets</a>
+            </div>
+            <div class="content-image">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/69b1909e-44b9-4c05-b286-905159537d7d.png" 
+                     alt="Taj Mahal at sunrise with reflecting pool in foreground" 
+                     onerror="this.src='https://via.placeholder.com/600x400?text=Taj+Mahal';">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer
+    <footer>
+    <section class="nearby-section">
+    <h3>Nearby Attractions in Agra</h3>
+
+    <div class="slideshow-container">
+        <div class="slide fade">
+        <img src="./images/site_0251_0037-1000-667-20151105103453.jpg" alt="Agra Fort">
+        <p>Agra Fort – A UNESCO World Heritage Site</p>
+        </div>
+        <div class="slide fade">
+        <img src="./images/istockphoto-1148433416-2048x2048.jpg" alt="Mehtab Bagh">
+        <p>Mehtab Bagh – Best view of Taj Mahal across Yamuna</p>
+        </div>
+        <div class="slide fade">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Itmad-Ud-Daulah%27s_Tomb_-_Baby_Taj.jpg" alt="Itimad-ud-Daulah’s Tomb">
+        <p>Itimad-ud-Daulah’s Tomb – The Baby Taj</p>
+        </div>
+        <div class="slide fade">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Fatehpur_Sikri.jpg" alt="Fatehpur Sikri">
+        <p>Fatehpur Sikri – The Red Sandstone Ghost City</p>
+        </div>
+        <div class="slide fade">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/Akbar%27s_Tomb%2C_Sikandra.jpg" alt="Akbar’s Tomb">
+        <p>Akbar’s Tomb – Emperor Akbar’s resting place</p>
+        </div>
+    </div>
+    </section>
+    </footer> -->
+<footer>
+  <div class="copyright">
+    <p>© 2025 Incredible India | Exploring Agra</p>
+  </div>
+</footer>
+<script>
+    let slideIndex = 0;
+    const slides = document.getElementsByClassName("slide");
+    function showSlides() {
+    for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+    }
+    slideIndex++;
+    if (slideIndex > slides.length) { slideIndex = 1; }
+    slides[slideIndex - 1].style.display = "block";
+    setTimeout(showSlides, 3000); // Change image every 3 seconds
+    }
+    showSlides();
+    </script>
+    <script src="./theme.js"></script>
+</body>
+</html>

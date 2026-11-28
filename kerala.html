@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kerala Backwaters - Incredible India</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <style>
+        /* Reset and base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-text {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: #FF9933;
+        }
+
+        .logo-text span {
+            color: #138808;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 2rem;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #FF9933;
+        }
+
+        /* Main Content Styles */
+        .kerala-content {
+            padding: 5rem 10%;
+            background-color: #fff;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #FF9933;
+            font-size: 2.2rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: #138808;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .content-text h3 {
+            color: #138808;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .content-text p, .content-text ul {
+            margin-bottom: 1rem;
+        }
+
+        .content-text ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+
+        .content-image img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #FF9933;
+            color: white;
+            padding: 0.8rem 2rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #e68a2e;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 3rem 10% 2rem;
+            text-align: center;
+        }
+
+        .copyright {
+            padding-top: 2rem;
+            border-top: 1px solid #555;
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <h1 class="logo-text">Incredible <span>India</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#destinations">Destinations</a></li>
+                    <li><a href="index.html#culture">Culture</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Kerala Backwaters Content -->
+    <section class="kerala-content">
+        <h2 class="section-title">Kerala Backwaters</h2>
+        <div class="content-grid">
+            <div class="content-text">
+                <h3>Overview</h3>
+                <p>The Kerala Backwaters are a network of serene lagoons, lakes, canals, and rivers running parallel to the Arabian Sea coast. They are one of India’s most tranquil and picturesque destinations, offering a unique ecosystem and cultural experience.</p>
+                
+                <h3>Highlights</h3>
+                <ul>
+                    <li><strong>Houseboat Cruises:</strong> Traditional kettuvallam houseboats offering overnight stays with local cuisine.</li>
+                    <li><strong>Alleppey & Kumarakom:</strong> Two of the most famous backwater destinations.</li>
+                    <li><strong>Bird Watching:</strong> Spot migratory birds at Kumarakom Bird Sanctuary.</li>
+                    <li><strong>Village Life:</strong> Explore traditional Kerala villages and coconut groves.</li>
+                </ul>
+
+                <h3>Cultural Significance</h3>
+                <p>The backwaters are deeply tied to Kerala’s culture and livelihood, supporting fishing, farming, and coir-making industries. Annual boat races like the Nehru Trophy Snake Boat Race draw huge crowds and celebrate community spirit.</p>
+
+                <h3>Visiting Information</h3>
+                <p><strong>Best Time to Visit:</strong> November to February (cool, pleasant weather).</p>
+                <p><strong>Activities:</strong> Houseboat rides, canoeing, fishing, ayurvedic wellness retreats.</p>
+                <p><strong>Nearest Airport:</strong> Cochin International Airport (75 km from Alleppey).</p>
+                <p><strong>Nearest Railway Station:</strong> Alappuzha Railway Station (3 km from Alleppey town).</p>
+
+                <h3>Interesting Facts</h3>
+                <ul>
+                    <li>Kerala has over 900 km of interconnected backwater canals.</li>
+                    <li>Houseboats today are modernized with luxury amenities, but were once used for transporting rice and spices.</li>
+                    <li>The backwaters support unique flora and fauna, including mangroves and freshwater fish.</li>
+                </ul>
+
+                <h3>Tips</h3>
+                <ul>
+                    <li>Book houseboats in advance during peak tourist season.</li>
+                    <li>Try traditional Kerala meals served on banana leaves.</li>
+                    <li>Carry mosquito repellent if staying overnight.</li>
+                </ul>
+
+                <a href="https://www.keralatourism.org/backwaters/" target="_blank" class="btn">Official Website</a>
+                <a href="https://www.keralatourism.org/responsible-tourism/houseboat-booking" target="_blank" class="btn">Book Houseboat</a>
+            </div>
+
+            <div class="content-image">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/92dda68a-3a0a-4683-86c4-455dbdc37745.png" 
+                     alt="Kerala backwaters with traditional houseboats and palm trees" 
+                     onerror="this.src='https://via.placeholder.com/600x400?text=Kerala+Backwaters';">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="copyright">
+            <p>© 2025 Incredible India. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="./theme.js"></script>
+</body>
+</html>

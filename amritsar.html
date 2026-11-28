@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Golden Temple - Incredible India</title>
+  <link rel="stylesheet" href="./css/style.css" />
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;}
+    body {background:#f5f5f5; color:#333; line-height:1.6;}
+    header {background:#fff; box-shadow:0 2px 5px rgba(0,0,0,0.1); position:sticky; top:0; z-index:100;}
+    .nav-container {display:flex; justify-content:space-between; align-items:center; padding:1rem 5%; max-width:1400px; margin:0 auto;}
+    .logo-text {font-weight:700; font-size:1.5rem; color:#FF9933;}
+    .logo-text span {color:#138808;}
+    nav ul {display:flex; list-style:none;}
+    nav ul li {margin-left:2rem;}
+    nav ul li a {text-decoration:none; color:#333; font-weight:500; transition:color 0.3s;}
+    nav ul li a:hover {color:#FF9933;}
+    .golden-content {padding:5rem 10%; background:#fff;}
+    .section-title {text-align:center; margin-bottom:3rem; color:#FF9933; font-size:2.2rem; position:relative;}
+    .section-title::after {content:''; position:absolute; bottom:-10px; left:50%; transform:translateX(-50%); width:80px; height:3px; background:#138808;}
+    .content-grid {display:grid; grid-template-columns:1fr 1fr; gap:3rem; align-items:start;}
+    .content-text h3 {color:#138808; margin-bottom:1rem; font-size:1.5rem;}
+    .content-text p, .content-text ul {margin-bottom:1rem;}
+    .content-text ul {list-style-type:disc; padding-left:20px;}
+    .content-image img {width:100%; border-radius:10px; box-shadow:0 5px 15px rgba(0,0,0,0.1);}
+    .btn {display:inline-block; background:#FF9933; color:white; padding:0.8rem 2rem; border-radius:30px; text-decoration:none; font-weight:600; transition:background 0.3s;}
+    .btn:hover {background:#e68a2e;}
+    footer {background:#333; color:white; padding:3rem 10% 2rem; text-align:center;}
+    .copyright {padding-top:2rem; border-top:1px solid #555; color:#aaa; font-size:0.9rem;}
+    @media(max-width:768px){.content-grid{grid-template-columns:1fr;}}
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <div class="logo">
+        <h1 class="logo-text">Incredible <span>India</span></h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#destinations">Destinations</a></li>
+          <li><a href="index.html#culture">Culture</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Golden Temple Content -->
+  <section class="golden-content">
+    <h2 class="section-title">Golden Temple, Amritsar</h2>
+    <div class="content-grid">
+      <div class="content-text">
+        <h3>History</h3>
+        <p>The Golden Temple, also known as Harmandir Sahib, is the holiest shrine of Sikhism located in Amritsar, Punjab. It was founded by Guru Ram Das in 1577 and later completed by Guru Arjan Dev in 1604, who installed the Adi Granth (the holy scripture) inside. The temple has stood as a beacon of spiritual solace and equality for centuries.</p>
+        
+        <h3>Architecture</h3>
+        <p>The temple is a breathtaking blend of Hindu and Islamic architectural styles:</p>
+        <ul>
+          <li><strong>Golden Dome:</strong> Covered with over 400 kg of pure gold, reflecting beautifully in the Amrit Sarovar (holy pool).</li>
+          <li><strong>Four Entrances:</strong> Symbolizing openness and acceptance of people from all faiths and backgrounds.</li>
+          <li><strong>Marble Inlay Work:</strong> Exquisite pietra dura designs and scripture engravings on marble walls.</li>
+          <li><strong>Amrit Sarovar:</strong> Sacred pool surrounding the temple, believed to have healing powers.</li>
+        </ul>
+
+        <h3>Cultural Significance</h3>
+        <p>The Golden Temple is not only a religious site but also a symbol of humility and equality. The <strong>Langar</strong> (community kitchen) serves free meals to nearly 100,000 people daily, regardless of caste, creed, or religion, making it the largest free kitchen in the world.</p>
+
+        <h3>Visiting Information</h3>
+        <p><strong>Location:</strong> Golden Temple Road, Atta Mandi, Katra Ahluwalia, Amritsar, Punjab, India.</p>
+        <p><strong>Timings:</strong> Open 24 hours a day, all days of the week.</p>
+        <p><strong>Entry Fees:</strong> Free for all visitors.</p>
+        <p><strong>Dress Code:</strong> Modest clothing, head covered with a scarf or cloth, and removal of shoes before entering.</p>
+
+        <h3>Interesting Facts</h3>
+        <ul>
+          <li>The temple attracts more visitors than the Taj Mahal annually.</li>
+          <li>The Guru Granth Sahib is taken to the Akal Takht every night and returned at dawn.</li>
+          <li>The temple has been rebuilt several times due to invasions, but always restored by Sikh devotees.</li>
+        </ul>
+
+        <h3>Tips</h3>
+        <ul>
+          <li>Visit early morning or late evening to witness the mesmerizing lighting and peaceful atmosphere.</li>
+          <li>Partake in the Langar to experience Sikh hospitality.</li>
+          <li>Maintain silence and respect while inside the sanctum.</li>
+        </ul>
+
+        <a href="https://www.goldentempleamritsar.org/" target="_blank" class="btn">Official Website</a>
+      </div>
+      <div class="content-image">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1b6675c0-0661-4dd6-b3ab-786b560cd9ae.png" 
+                     alt="Golden Temple Amritsar with illuminated complex and sacred pool" 
+                     onerror="this.src='https://via.placeholder.com/600x400?text=Golden+Temple';">
+            </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="copyright">
+      <p>© 2025 Incredible India. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="./theme.js"></script>
+</body>
+</html>

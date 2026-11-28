@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Incredible India | Gallery</title>
+  <link rel="stylesheet" href="./css/style.css" />
+  <style>
+/* ===== Week 7 Gallery Styles ===== */
+    .gallery-section {
+    padding: 60px 20px;
+    background: #fafafa;
+    text-align: center;
+    }
+
+    .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    }
+
+    .gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    }
+
+    .gallery-item:hover {
+    transform: scale(1.05);
+    }
+
+    .gallery-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    }
+
+    .gallery-item .caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    font-size: 1rem;
+    padding: 8px 0;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    }
+
+    .gallery-item:hover .caption {
+    opacity: 1;
+    }
+
+    /* Modal (Full Image View) */
+    .modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background: rgba(0, 0, 0, 0.9);
+    }
+
+    .modal-content {
+      display: block;
+      margin: 5% auto;
+      max-width: 60%;
+      max-height: 80vh; /* prevent overflow on tall screens */
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+      transition: transform 0.3s ease;
+    }
+
+    @media (max-width: 768px) {
+      .modal-content {
+        max-width: 85%;
+        max-height: 70vh;
+      }
+    }
+
+    .close {
+      position: absolute;
+      top: 20px;
+      right: 35px;
+      color: white;
+      font-size: 40px;
+      cursor: pointer;
+      }
+
+      #modalCaption {
+      text-align: center;
+      color: #fff;
+      margin-top: 10px;
+      font-size: 1.2rem;
+      }
+
+    .modal-content {
+      transform: scale(0.95);
+      opacity: 0;
+      animation: zoomIn 0.3s forwards;
+    }
+
+    @keyframes zoomIn {
+      to {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <div class="logo">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8173fe08-95e7-430b-81e7-c2eb6e273a61.png" alt="Incredible India Logo">
+        <h1 class="logo-text">Incredible <span>India</span></h1>
+      </div>
+      <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./culture.html">Culture</a></li>
+            <li><a href="./gallery.html">Gallery</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <section class="gallery-section" id="gallery">
+        <h2 class="section-title">📸 Incredible India Gallery</h2>
+
+        <!-- 🏛️ Historical / Architectural -->
+        <h3 class="category-title">🏛️ Historical / Architectural</h3>
+        <div class="gallery-grid">
+          <div class="gallery-item"> <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/69b1909e-44b9-4c05-b286-905159537d7d.png" 
+                     alt="Taj Mahal" 
+                     onerror="this.src='https://via.placeholder.com/600x400?text=Taj+Mahal';"><div class="caption">Taj Mahal – a marble wonder symbolizing eternal love in Agra.</div></div>
+                     
+          <div class="gallery-item"><img src="./images/MYSORE.jpg" alt="Mysore Palace" /><div class="caption">Mysore Palace – a majestic royal residence rich in Indo-Saracenic art.</div></div>
+          <div class="gallery-item"><img src="./images/HAMPI.jpeg" alt="Hampi" /><div class="caption">Hampi – ancient ruins of the Vijayanagar Empire filled with heritage.</div></div>
+          <div class="gallery-item"><img src="./images/AJANTA-ELLORA.jpg" alt="Ajanta & Ellora" /><div class="caption">Ajanta & Ellora – rock-cut caves showcasing exquisite ancient Indian art.</div></div>
+          <div class="gallery-item"><img src="./images/RED-FORT.jpg" alt="Red Fort" /><div class="caption">Red Fort – a UNESCO World Heritage site and a symbol of India's rich history.</div></div>
+          <div class="gallery-item"><img src="./images/GATEWAY OF INDIA.jpeg" alt="Gateway of India" /><div class="caption">Gateway of India – an iconic arch monument in Mumbai.</div></div>
+          <div class="gallery-item"><img src="./images/QUTUB MINAR.jpg" alt="Qutub Minar" /><div class="caption">Qutub Minar – the tallest brick minaret in the world, located in Delhi.</div></div>
+          <div class="gallery-item"><img src="./images/HAWA MAHEL.jpeg" alt="Hawa Mahal" /><div class="caption">Hawa Mahal – a stunning palace known for its unique architecture in Jaipur.</div></div>
+        </div>
+
+        <!-- 🕉️ Spiritual / Religious -->
+        <h3 class="category-title">🕉️ Spiritual / Religious</h3>
+        <div class="gallery-grid">
+          <div class="gallery-item"><img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1b6675c0-0661-4dd6-b3ab-786b560cd9ae.png" 
+                     alt="Golden Temple" 
+                     onerror="this.src='https://via.placeholder.com/600x400?text=Golden+Temple';"><div class="caption">Golden Temple – a sacred Sikh shrine in Amritsar.</div></div>
+          <div class="gallery-item"><img src="./images/LOTUS TEMPLE.jpg" alt="Lotus Temple" /><div class="caption">Lotus Temple – a Bahá'í House of Worship in Delhi.</div></div>
+          <div class="gallery-item"><img src="./images/MADURAI.jpg" alt="Meenakshi Temple" /><div class="caption">Meenakshi Temple – a historic Hindu temple in Madurai.</div></div>
+          <div class="gallery-item"><img src="./images/VARANASI.jpeg" alt="Varanasi" /><div class="caption">Varanasi – a city on the banks of the Ganges, known for its ghats and temples.</div></div>
+          <div class="gallery-item"><img src="./images/KEDARNATH.jpg" alt="Kedarnath" /><div class="caption">Kedarnath – a sacred Hindu pilgrimage site in the Himalayas.</div></div>
+          <div class="gallery-item"><img src="./images/SOMNATH.jpeg" alt="Somnath Temple" /><div class="caption">Somnath Temple – one of the twelve Jyotirlinga shrines of Shiva.</div></div>
+          <div class="gallery-item"><img src="./images/HARIDWAR.jpg" alt="Haridwar" /><div class="caption">Haridwar – a sacred city where the Ganges exits the mountains.</div></div>
+          <div class="gallery-item"><img src="./images/DWARKA.jpg" alt="Dwarka Temple" /><div class="caption">Dwarka Temple – an ancient temple dedicated to Lord Krishna.</div></div>
+        </div>
+
+        <!-- 🌿 Natural / Wildlife -->
+        <h3 class="category-title">🌿 Natural / Wildlife</h3>
+        <div class="gallery-grid">
+          <div class="gallery-item"><img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/92dda68a-3a0a-4683-86c4-455dbdc37745.png" 
+                     alt="Kerala backwaters" 
+                     onerror="this.src='https://via.placeholder.com/600x400?text=Kerala+Backwaters';"><div class="caption">Kerala Backwaters – a network of lagoons and lakes in Kerala.</div></div>
+          <div class="gallery-item"><img src="./images/SUNDARBANS.jpg" alt="Sundarbans" /><div class="caption">Sundarbans – the largest mangrove forest in the world, home to the Bengal tiger.</div></div>
+          <div class="gallery-item"><img src="./images/RANTHAMBORE.jpeg" alt="Ranthambore" /><div class="caption">Ranthambore – a famous national park known for its tiger population.</div></div>
+          <div class="gallery-item"><img src="./images/KAZIRANGA.jpg" alt="Kaziranga National Park" /><div class="caption">Kaziranga National Park – home to the Indian one-horned rhinoceros.</div></div>
+          <div class="gallery-item"><img src="./images/JIM COMBERTT.jpeg" alt="Jim Corbett" /><div class="caption">Jim Corbett – India's oldest national park, known for its Bengal tigers.</div></div>
+          <div class="gallery-item"><img src="./images/GIR.jpeg" alt="Gir Forest" /><div class="caption">Gir Forest – the only natural habitat of the Asiatic lion.</div></div>
+          <div class="gallery-item"><img src="./images/PERIYAR.jpg" alt="Periyar" /><div class="caption">Periyar – a renowned wildlife sanctuary in Thekkady, Kerala.</div></div>
+          <div class="gallery-item"><img src="./images/PENCH.jpeg" alt="Pench National Park" /><div class="caption">Pench National Park – known for its population of tigers and other wildlife.</div></div>
+        </div>
+
+        <!-- 🏖️ Beaches & Islands -->
+        <h3 class="category-title">🏖️ Beaches & Islands</h3>
+        <div class="gallery-grid">
+          <div class="gallery-item"><img src="./images/GOA.jpg" alt="Goa Beaches" /><div class="caption">Goa – golden beaches and vibrant nightlife by the Arabian Sea.</div></div>
+          <div class="gallery-item"><img src="./images/ANDAMAN-NICOBAR.jpg" alt="Andaman Islands" /><div class="caption">Andaman Islands – turquoise waters and coral reefs in paradise.</div></div>
+          <div class="gallery-item"><img src="./images/LAKSHADWEEP.jpg" alt="Lakshadweep" /><div class="caption">Lakshadweep – a tropical paradise with stunning beaches and lagoons.</div></div>
+          <div class="gallery-item"><img src="./images/PONDICHERRY.jpg" alt="Pondicherry" /><div class="caption">Pondicherry – a French colonial town with beautiful beaches.</div></div>
+          <div class="gallery-item"><img src="./images/GOKARNA.png" alt="Gokarna" /><div class="caption">Gokarna – a serene beach town known for its temples and coastline.</div></div>
+          <div class="gallery-item"><img src="./images/DIU.jpg" alt="Diu" /><div class="caption">Diu – a coastal town with stunning beaches and Portuguese architecture.</div></div>
+          <div class="gallery-item"><img src="./images/DHANUSHKODI.jpg" alt="Dhanushkodi Beach" /><div class="caption">Dhanushkodi Beach – a ghost town with hauntingly beautiful landscapes.</div></div>
+          <div class="gallery-item"><img src="./images/ALAPPUZHA.jpg" alt="Alappuzha Beach" /><div class="caption">Alappuzha Beach – known for its backwaters and houseboat cruises.</div></div>
+        </div>
+
+        <!-- 🏔️ Hill Stations -->
+        <h3 class="category-title">🏔️ Hill Stations</h3>
+        <div class="gallery-grid">
+          <div class="gallery-item"><img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/a8812344-5800-4bd9-b135-8ecc7cda9830.png" 
+                     alt="Himalayan peaks" 
+                     onerror="this.src='https://via.placeholder.com/600x400?text=Himalayan+Peaks';"><div class="caption">Himalayas – snow-capped peaks offering serene trekking trails</div></div>
+          <div class="gallery-item"><img src="./images/DARJEELING.jpg" alt="Darjeeling" /><div class="caption">Darjeeling – the queen of hills known for tea and Toy Train rides.</div></div>
+          <div class="gallery-item"><img src="./images/KASHMEER VALLEY.jpg" alt="Kashmir Valley" /><div class="caption">Kashmir Valley – paradise on earth with lakes and snow peaks.</div></div>
+          <div class="gallery-item"><img src="./images/LEH-LADAKH.jpg" alt="Leh-Ladakh" /><div class="caption">Leh-Ladakh – a high-altitude desert known for its stunning landscapes.</div></div>
+          <div class="gallery-item"><img src="./images/MANALI.jpg" alt="Manali" /><div class="caption">Manali – a popular hill station known for skiing and adventure sports.</div></div>
+          <div class="gallery-item"><img src="./images/OOTY.jpg" alt="Ooty" /><div class="caption">Ooty – a charming hill station known for its tea gardens and cool climate.</div></div>
+          <div class="gallery-item"><img src="./images/NAINITAL.jpg" alt="Nainital" /><div class="caption">Nainital – a picturesque lake town surrounded by mountains.</div></div>
+          <div class="gallery-item"><img src="./images/MUSSOORIE.jpg" alt="Mussoorie" /><div class="caption">Mussoorie – the queen of hills known for its colonial architecture.</div></div>
+        </div>
+
+        <!-- Modal for full image preview -->
+        <div class="modal" id="imageModal">
+          <span class="close">&times;</span>
+          <img class="modal-content" id="modalImg" />
+          <div id="modalCaption"></div>
+        </div>
+      </section>
+    <footer>
+        <div class="copyright">
+            <p>© 2025 Incredible India. All rights reserved.</p>
+        </div>
+    </footer>
+    <script>
+    // Gallery Modal Script
+        const galleryItems = document.querySelectorAll(".gallery-item img");
+        const modal = document.getElementById("imageModal");
+        const modalImg = document.getElementById("modalImg");
+        const modalCaption = document.getElementById("modalCaption");
+        const closeBtn = document.querySelector(".modal .close");
+
+        // Open modal when image is clicked
+        galleryItems.forEach((img) => {
+            img.addEventListener("click", () => {
+            modal.style.display = "block";
+            modalImg.src = img.src;
+            modalCaption.textContent = img.alt;
+            });
+        });
+
+        // Close when × clicked
+        closeBtn.addEventListener("click", () => {
+            modal.style.display = "none";
+        });
+
+        // Close when clicking outside image
+        modal.addEventListener("click", (e) => {
+            if (e.target === modal) {
+            modal.style.display = "none";
+            }
+        });
+    </script>
+    <script src="./theme.js"></script>
+</body>
+</html>

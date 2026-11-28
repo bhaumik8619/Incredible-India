@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gateway of India - Incredible India</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <style>
+        /* Reset and base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-text {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: #FF9933;
+        }
+
+        .logo-text span {
+            color: #138808;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 2rem;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #FF9933;
+        }
+
+        /* Main Content Styles */
+        .gateway-content {
+            padding: 5rem 10%;
+            background-color: #fff;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #FF9933;
+            font-size: 2.2rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: #138808;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .content-text h3 {
+            color: #138808;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .content-text p, .content-text ul {
+            margin-bottom: 1rem;
+        }
+
+        .content-text ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+
+        .content-image img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #FF9933;
+            color: white;
+            padding: 0.8rem 2rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #e68a2e;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 3rem 10% 2rem;
+            text-align: center;
+        }
+
+        .copyright {
+            padding-top: 2rem;
+            border-top: 1px solid #555;
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .section-title {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <h1 class="logo-text">Incredible <span>India</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#destinations">Destinations</a></li>
+                    <li><a href="index.html#culture">Culture</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Gateway of India Details Section -->
+    <section class="gateway-content">
+        <h2 class="section-title">Gateway of India, Mumbai</h2>
+        <div class="content-grid">
+            <div class="content-text">
+                <h3>History</h3>
+                <p>The Gateway of India was built in 1924 to commemorate the visit of King George V and Queen Mary to India in 1911. Designed by architect George Wittet, it is an iconic monument of Mumbai and a symbol of the city’s colonial past and maritime significance.</p>
+                
+                <h3>Architecture</h3>
+                <p>The monument showcases Indo-Saracenic architecture:</p>
+                <ul>
+                    <li><strong>Arches:</strong> Central archway standing 26 meters high, combining Hindu and Muslim architectural styles.</li>
+                    <li><strong>Dome:</strong> Large central dome surrounded by smaller domes and decorative motifs.</li>
+                    <li><strong>Material:</strong> Constructed using yellow basalt and reinforced concrete, with detailed latticework and ornamentation.</li>
+                    <li><strong>Surroundings:</strong> Located on the waterfront, with views of the Arabian Sea and nearby Elephanta Caves ferry point.</li>
+                </ul>
+                
+                <h3>Cultural Significance</h3>
+                <p>The Gateway of India is a cultural and historical landmark of Mumbai, attracting tourists, photographers, and local gatherings. It marks the ceremonial entrance to India for Viceroys and Governors during the British era.</p>
+                
+                <h3>Visiting Information</h3>
+                <p><strong>Location:</strong> Apollo Bunder, Mumbai, Maharashtra, India</p>
+                <p><strong>Timings:</strong> Open 24 hours</p>
+                <p><strong>Entry Fees:</strong> Free</p>
+                <p><strong>Best Time to Visit:</strong> October to March for pleasant weather and clear views of the sea.</p>
+                <p><strong>Getting There:</strong></p>
+                <ul>
+                    <li><strong>By Train:</strong> Chhatrapati Shivaji Maharaj Terminus (CST) - 2 km away</li>
+                    <li><strong>By Road:</strong> Buses, taxis, and auto-rickshaws from Mumbai city</li>
+                    <li><strong>By Ferry:</strong> Regular ferries to Elephanta Caves</li>
+                </ul>
+                
+                <h3>Interesting Facts</h3>
+                <ul>
+                    <li>The last British troops left India from the Gateway of India in 1948, marking the end of colonial rule.</li>
+                    <li>It has been featured in numerous Bollywood films and international media.</li>
+                    <li>It is a popular spot for cultural events, photo shoots, and celebrations.</li>
+                </ul>
+                
+                <h3>Conservation Efforts</h3>
+                <p>The Archaeological Survey of India (ASI) maintains the Gateway of India, ensuring its structural integrity and preserving its historic charm.</p>
+                
+                <a href="https://asi.nic.in/" target="_blank" class="btn">Official Website</a>
+            </div>
+            <div class="content-image">
+                <img src="./images/GATEWAY OF INDIA.jpeg" alt="Gateway of India, Mumbai">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="copyright">
+            <p>© 2025 Incredible India. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="./theme.js"></script>
+</body>
+</html>

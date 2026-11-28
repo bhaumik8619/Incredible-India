@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Incredible India</title>
+
+    <link rel="stylesheet" href="./css/style.css" />
+    <style>
+      /* Quiz Section Styles */
+      .quiz-section {
+        padding: 60px 20px;
+        max-width: 800px;
+        margin: 0 auto;
+        background: #f5f5f5;
+      }
+
+      .quiz-container {
+        background: white;
+        padding: 40px;
+        border-radius: 15px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      }
+
+      .question-text {
+        font-size: 1.5rem;
+        margin-bottom: 30px;
+        color: #FF9933;
+        text-align: center;
+      }
+
+      .options-container {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        margin-bottom: 20px;
+      }
+
+      .quiz-option {
+        background: #f8f9fa;
+        padding: 15px 20px;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: all 0.3s;
+        border: 2px solid transparent;
+        display: flex;
+        align-items: center;
+      }
+
+      .quiz-option:hover {
+        background: #e9ecef;
+        border-color: #FF9933;
+        transform: translateX(5px);
+      }
+
+      .quiz-option input[type="radio"] {
+        margin-right: 15px;
+        cursor: pointer;
+        width: 20px;
+        height: 20px;
+        accent-color: #FF9933;
+      }
+
+      .quiz-option label {
+        cursor: pointer;
+        font-size: 1.1rem;
+        flex: 1;
+      }
+
+      .quiz-result {
+        background: white;
+        padding: 40px;
+        border-radius: 15px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        text-align: center;
+        animation: fadeIn 0.5s ease-in;
+      }
+
+      .quiz-result h3 {
+        color: #138808;
+        font-size: 2rem;
+        margin-bottom: 20px;
+      }
+
+      .quiz-result p {
+        font-size: 1.2rem;
+        margin: 20px 0;
+        line-height: 1.6;
+        color: #333;
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @media (max-width: 768px) {
+        .quiz-container {
+          padding: 20px;
+        }
+
+        .question-text {
+          font-size: 1.2rem;
+        }
+
+        .quiz-option label {
+          font-size: 1rem;
+        }
+      }
+      .gallery-grid img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+    </style>
+  </head>
+  <body>
+    <!-- Header Section -->
+    <header>
+      <div class="nav-container">
+        <div class="logo">
+          <img
+            src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8173fe08-95e7-430b-81e7-c2eb6e273a61.png"
+            alt="Incredible India logo featuring the Ashoka Chakra"
+          />
+          <h1 class="logo-text">Incredible <span>India</span></h1>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="./culture.html">Culture</a></li>
+            <li><a href="./gallery.html">Gallery</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+            <li>
+            <div class="theme-toggle">
+              <input type="checkbox" id="darkModeSwitch" />
+              <label for="darkModeSwitch" class="toggle-label">
+                <span class="toggle-ball"></span>
+              </label>
+            </div>
+          </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <img
+        src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8f2ec7da-de52-4a7d-80f2-fd1cd88730ea.png"
+        alt="Panoramic view of India including Taj Mahal, Kerala backwaters, Himalayan mountains, and Thar desert"
+      />
+      <img
+        src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/92dda68a-3a0a-4683-86c4-455dbdc37745.png"
+        alt="Kerala backwaters with traditional houseboats and palm trees"
+      />
+      <div class="hero-content">
+        <h1>Discover Incredible India</h1>
+        <p>
+          Explore the land of ancient heritage, diverse cultures, and
+          breathtaking landscapes
+        </p>
+        <a href="#destinations" class="btn">Explore Destinations</a>
+      </div>
+    </section>
+
+    <!-- About India Section -->
+    <section class="about-india" id="about">
+      <h2 class="section-title">About India</h2>
+      <div class="about-content">
+        <div class="about-text">
+          <h3>A Land of Diversity</h3>
+          <p>
+            India, the world's largest democracy and second most populous
+            country, is a land of rich cultural heritage and geographical
+            diversity. From the mighty Himalayas in the north to the
+            sun-drenched beaches in the south, India offers an unparalleled
+            variety of experiences.
+          </p>
+          <p>
+            With over 1.3 billion people, India is home to numerous religions,
+            languages, and ethnic groups, all coexisting in harmony. This
+            diversity is reflected in its festivals, cuisine, clothing, and
+            traditions, making India a truly unique destination.
+          </p>
+          <p>
+            The country's history spans over 5,000 years, with influences from
+            various dynasties and empires, resulting in architectural marvels
+            like the Taj Mahal, ancient temples of Khajuraho, and colonial-era
+            buildings.
+          </p>
+        </div>
+        <div class="about-image">
+          <img
+            src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b817b306-0d2b-4780-a1f6-127459907fe5.png"
+            alt="India political map showing state boundaries and major cities with national colors"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Destinations Gallery -->
+    <section class="destinations" id="destinations">
+      <h2 class="section-title">Popular Destinations</h2>
+
+      <!-- Search Box -->
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="🔍 Search destinations..." />
+      </div>
+      <p id="noResults" style="display:none; text-align:center; margin-top:10px; color:red; font-weight:600;">
+        No destinations found.
+      </p>
+      <!-- REGION FILTER -->
+      <div class="filter-container">
+        <label for="regionFilter">Filter by Region:</label>
+        <select id="regionFilter">
+          <option value="all">All Regions</option>
+          <option value="north">North India</option>
+          <option value="south">South India</option>
+          <option value="east">East India</option>
+          <option value="west">West India</option>
+        </select>
+        <style>
+          /* REGION FILTER STYLE */
+          .filter-container {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 10px;
+            margin: 30px 10%;
+          }
+
+          .filter-container label {
+            font-weight: 500;
+            color: #444;
+            font-size: 1rem;
+          }
+
+          .filter-container select {
+            padding: 8px 15px;
+            font-size: 1rem;
+            border: 2px solid #ff8b1e;
+            border-radius: 25px;
+            outline: none;
+            background: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+          }
+
+          .filter-container select:hover {
+            border-color: #e67a00;
+            box-shadow: 0 0 8px rgba(255,139,30,0.3);
+          }
+        </style>
+      </div>
+
+      <!-- Historical / Architectural -->
+      <h3 class="category-title">🏛️ Historical / Architectural</h3>
+      <br />
+      <div class="destinations-grid">
+        <!-- Taj Mahal -->
+        <div class="destination-card" data-region="north">
+          <div class="card-image">
+            <img
+              src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/69b1909e-44b9-4c05-b286-905159537d7d.png"
+              alt="Taj Mahal at sunrise with reflecting pool in foreground"
+              onerror="this.src='https://via.placeholder.com/600x400?text=Taj+Mahal';"
+            />
+          </div>
+          <div class="card-content">
+            <h3>Taj Mahal, Agra</h3>
+            <p>
+              The Taj Mahal, a white marble mausoleum built by Shah Jahan,
+              symbolizes eternal love.<br />One of the world's most famous
+              Mughal monuments and a UNESCO World Heritage site.
+            </p>
+            <a href="./Taj.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Mysore Palace -->
+        <div class="destination-card" data-region="south">
+          <div class="card-image">
+            <img src="images/MYSORE.jpg" alt="Mysore Palace in Karnataka" />
+          </div>
+          <div class="card-content">
+            <h3>Mysore Palace</h3>
+            <p>
+              Mysore Palace is a royal residence showcasing Indo-Saracenic
+              architecture. It dazzles with thousands of lights during the
+              Dussehra festival.
+            </p>
+            <a href="./Mysore.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Hampi -->
+        <div class="destination-card" data-region="south">
+          <div class="card-image">
+            <img
+              src="./images/HAMPI.jpeg"
+              alt="Hampi ancient ruins and temples"
+            />
+          </div>
+          <div class="card-content">
+            <h3>Hampi</h3>
+            <p>
+              Hampi hosts vast Vijayanagara ruins with temple complexes and
+              surreal boulder landscapes. Famous for its ancient architecture
+              and UNESCO heritage sites.
+            </p>
+            <a href="./Hampi.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Ajanta Ellora -->
+        <div class="destination-card" data-region="west">
+          <div class="card-image">
+            <img src="./images/AJANTA-ELLORA.jpg" alt="Ajanta & Ellora Caves" />
+          </div>
+          <div class="card-content">
+            <h3>Ajanta & Ellora Caves</h3>
+            <p>
+              Ajanta & Ellora are rock-cut cave complexes featuring ancient
+              murals and temples.Renowned for Buddhist, Hindu and Jain
+              sculptures and wall paintings.
+            </p>
+            <a href="./Ajanta.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Red Fort -->
+        <div class="destination-card" data-region="north">
+          <div class="card-image">
+            <img src="images/RED-FORT.jpg" alt="Red Fort" />
+          </div>
+          <div class="card-content">
+            <h3>Red Fort</h3>
+            <p>
+              Red Fort is a grand Mughal fortress in Delhi, built of red
+              sandstone.Historic seat of emperors and a symbol of India's rich
+              past (UNESCO site).
+            </p>
+            <a href="./RedFort.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Gateway of India -->
+        <div class="destination-card" data-region="west">
+          <div class="card-image">
+            <img src="images/GATEWAY OF INDIA.jpeg" alt="Gateway of India" />
+          </div>
+          <div class="card-content">
+            <h3>Gateway of India</h3>
+            <p>
+              Gateway of India is Mumbai's iconic waterfront arch built during
+              the British era. A popular landmark overlooking the Arabian Sea
+              and ferry hub to the Elephanta Caves.
+            </p>
+            <a href="./Gateway.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Qutub Minar -->
+        <div class="destination-card" data-region="north">
+          <div class="card-image">
+            <img src="./images/QUTUB MINAR.jpg" alt="Qutub Minar" />
+          </div>
+          <div class="card-content">
+            <h3>Qutub Minar</h3>
+            <p>
+              Qutub Minar in Delhi is the tallest brick minaret in the world,
+              built in the 12th century. A UNESCO World Heritage site and an
+              outstanding example of Indo-Islamic architecture.
+            </p>
+            <a href="./Qutub.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Hawa Mahal -->
+        <div class="destination-card" data-region="north">
+          <div class="card-image">
+            <img src="./images/HAWA MAHEL.jpeg" alt="Hawa Mahal Jaipur" />
+          </div>
+          <div class="card-content">
+            <h3>Hawa Mahal</h3>
+            <p>
+              Hawa Mahal in Jaipur, known as the "Palace of Winds," features
+              intricate lattice windows. Built for royal women to observe street
+              life while maintaining privacy.
+            </p>
+            <a href="./HawaMahal.html" class="btn">Learn More</a>
+          </div>
+        </div>
+      </div>
+      <br />
+
+      <!-- Spiritual / Religious -->
+      <h3 class="category-title">🕉️ Spiritual / Religious</h3>
+      <br />
+      <div class="destinations-grid">
+        <!-- Golden Temple -->
+        <div class="destination-card" data-region="north">
+          <div class="card-image">
+            <img
+              src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1b6675c0-0661-4dd6-b3ab-786b560cd9ae.png"
+              alt="Golden Temple Amritsar with illuminated complex and sacred pool"
+            />
+          </div>
+          <div class="card-content">
+            <h3>Golden Temple, Amritsar</h3>
+            <p>
+              The Golden Temple (Harmandir Sahib) in Amritsar is the holiest
+              Sikh shrine. Known for its golden façade, sacred pool and
+              community langar (free kitchen).
+            </p>
+            <a href="./amritsar.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Lotus Temple -->
+        <div class="destination-card" data-region="north">
+          <div class="card-image">
+            <img src="./images/LOTUS TEMPLE.jpg" alt="Lotus Temple Delhi" />
+          </div>
+          <div class="card-content">
+            <h3>Lotus Temple</h3>
+            <p>
+              The Lotus Temple in Delhi is a Bahá'í House of Worship shaped like
+              a lotus. Famous for its peaceful ambience and stunning modern
+              architecture.
+            </p>
+            <a href="./lotus.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Meenakshi Temple -->
+        <div class="destination-card" data-region="south">
+          <div class="card-image">
+            <img src="./images/MADURAI.jpg" alt="Meenakshi Temple, Madurai" />
+          </div>
+          <div class="card-content">
+            <h3>Meenakshi Temple, Madurai</h3>
+            <p>
+              Meenakshi Temple in Madurai features towering colourful gopurams
+              and intricate sculptures. A major Dravidian temple known for its
+              religious festivals and artistry.
+            </p>
+            <a href="./meenakshi.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Varanasi -->
+        <div class="destination-card" data-region="north">
+          <div class="card-image">
+            <img
+              src="./images/VARANASI.jpeg"
+              alt="Varanasi ghats with boats during sunrise"
+            />
+          </div>
+          <div class="card-content">
+            <h3>Varanasi Ghats</h3>
+            <p>
+              Varanasi Ghats line the Ganges and are the spiritual heart of
+              Hindu ritual life. Visitors experience sunrise boat rides, aarti
+              ceremonies and ancient temples.
+            </p>
+            <a href="./Varanasi.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Kedarnath -->
+        <div class="destination-card" data-region="north">
+          <div class="card-image">
+            <img src="images/KEDARNATH.jpg" alt="Kedarnath" />
+          </div>
+          <div class="card-content">
+            <h3>Kedarnath</h3>
+            <p>
+              Kedarnath is a revered Himalayan temple and one of the Char Dham
+              pilgrimage sites. Set high in the mountains, it draws devotees and
+              trekkers alike.
+            </p>
+            <a href="./Kedarnath.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Somnath -->
+        <div class="destination-card" data-region="west">
+          <div class="card-image">
+            <img src="./images/SOMNATH.jpeg" alt="Somnath Temple" />
+          </div>
+          <div class="card-content">
+            <h3>Somnath Temple</h3>
+            <p>
+              Somnath Temple, on Gujarat's coast, is one of the twelve
+              Jyotirlinga shrines of Shiva. Historic and spiritual site, famous
+              for its long religious legacy and seafront setting.
+            </p>
+            <a href="./Somnath.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Haridwar -->
+        <div class="destination-card" data-region="north">
+          <div class="card-image">
+            <img src="./images/HARIDWAR.jpg" alt="Haridwar Ganga Aarti" />
+          </div>
+          <div class="card-content">
+            <h3>Haridwar</h3>
+            <p>
+              Haridwar, on the banks of the Ganges, is one of Hinduism's seven
+              holiest cities. Known for its evening Ganga Aarti at Har Ki Pauri
+              and as a gateway to the Char Dham Yatra.
+            </p>
+            <a href="./Haridwar.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Dwarka -->
+        <div class="destination-card" data-region="west">
+          <div class="card-image">
+            <img src="./images/DWARKA.jpg" alt="Dwarka Temple" />
+          </div>
+          <div class="card-content">
+            <h3>Dwarka</h3>
+            <p>
+              Dwarka, one of the Char Dham pilgrimage sites, is believed to be
+              Lord Krishna's ancient kingdom. The Dwarkadhish Temple is a major
+              spiritual center on the western coast of India.
+            </p>
+            <a href="./Dwarka.html" class="btn">Learn More</a>
+          </div>
+        </div>
+      </div>
+      <br />
+
+      <!-- Natural / Wildlife -->
+      <h3 class="category-title">🌿 Natural / Wildlife</h3>
+      <br />
+      <div class="destinations-grid">
+        <!-- Kerala -->
+        <div class="destination-card" data-region="south">
+          <div class="card-image">
+            <img
+              src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/92dda68a-3a0a-4683-86c4-455dbdc37745.png"
+              alt="Kerala backwaters"
+            />
+          </div>
+          <div class="card-content">
+            <h3>Kerala Backwaters</h3>
+            <p>
+              The Kerala Backwaters offer serene houseboat cruises through lush
+              coconut groves. A unique network of lagoons, lakes, and canals
+              perfect for relaxation.
+            </p>
+            <a href="./kerala.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Sundarbans -->
+        <div class="destination-card" data-region="east">
+          <div class="card-image">
+            <img
+              src="./images/SUNDARBANS.jpg"
+              alt="Sundarbans mangrove forest with tiger"
+            />
+          </div>
+          <div class="card-content">
+            <h3>Sundarbans</h3>
+            <p>
+              The Sundarbans is the world's largest mangrove forest. Famous for
+              its Royal Bengal Tigers, saltwater crocodiles, and rich
+              biodiversity.
+            </p>
+            <a href="./Sundarbans.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Ranthambore -->
+        <div class="destination-card" data-region="west">
+          <div class="card-image">
+            <img
+              src="./images/RANTHAMBORE.jpeg"
+              alt="Ranthambore National Park"
+            />
+          </div>
+          <div class="card-content">
+            <h3>Ranthambore National Park</h3>
+            <p>
+              Ranthambore National Park in Rajasthan is renowned for tiger
+              safaris. Wildlife spotting amidst ancient ruins and the iconic
+              Ranthambore Fort.
+            </p>
+            <a href="./Ranthambore.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Kaziranga -->
+        <div class="destination-card" data-region="east">
+          <div class="card-image">
+            <img src="images/KAZIRANGA.jpg" alt="Kaziranga" />
+          </div>
+          <div class="card-content">
+            <h3>Kaziranga National Park</h3>
+            <p>
+              Kaziranga National Park in Assam is a UNESCO site. Home to the
+              one-horned rhinoceros, elephants, and diverse birdlife.
+            </p>
+            <a href="./Kaziranga.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Jim Corbett -->
+        <div class="destination-card" data-region="north">
+          <div class="card-image">
+            <img src="images/JIM COMBERTT.jpeg" alt="Jim Corbett" />
+          </div>
+          <div class="card-content">
+            <h3>Jim Corbett National Park</h3>
+            <p>
+              Jim Corbett National Park in Uttarakhand is India's oldest
+              reserve. Known for tigers, leopards, and thrilling jeep safaris in
+              the Himalayan foothills.
+            </p>
+            <a href="./Jim Corbett.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Gir Forest -->
+        <div class="destination-card" data-region="west">
+          <div class="card-image">
+            <img src="images/GIR.jpeg" alt="Gir Forest" />
+          </div>
+          <div class="card-content">
+            <h3>Gir Forest</h3>
+            <p>
+              Gir Forest in Gujarat is the only natural habitat of Asiatic
+              lions. A major wildlife destination with leopards, antelopes, and
+              over 300 bird species.
+            </p>
+            <a href="./Gir.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Periyar National Park -->
+        <div class="destination-card" data-region="south">
+          <div class="card-image">
+            <img src="./images/PERIYAR.jpg" alt="Periyar National Park" />
+          </div>
+          <div class="card-content">
+            <h3>Periyar National Park</h3>
+            <p>
+              Periyar National Park in Kerala is famous for its elephants and
+              scenic Periyar Lake. A haven for wildlife lovers with boat safaris
+              through lush forests.
+            </p>
+            <a href="./Periyar.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Pench National Park -->
+        <div class="destination-card" data-region="north">
+          <div class="card-image">
+            <img src="./images/PENCH.jpeg" alt="Pench National Park" />
+          </div>
+          <div class="card-content">
+            <h3>Pench National Park</h3>
+            <p>
+              Pench National Park, spread across Madhya Pradesh and Maharashtra,
+              inspired Kipling's "The Jungle Book." Known for tigers, leopards,
+              and diverse flora and fauna.
+            </p>
+            <a href="./Pench.html" class="btn">Learn More</a>
+          </div>
+        </div>
+      </div>
+      <br />
+
+      <!-- Beaches & Islands -->
+      <h3 class="category-title">🏖️ Beaches & Islands</h3>
+      <br />
+      <div class="destinations-grid">
+        <!-- Goa -->
+        <div class="destination-card" data-region="west">
+          <div class="card-image">
+            <img
+              src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/01af4078-ec2e-4f8b-9b93-7fb51d354041.png"
+              alt="Goa Beaches"
+            />
+          </div>
+          <div class="card-content">
+            <h3>Goa Beaches</h3>
+            <p>
+              Goa is India's party capital with golden beaches and vibrant
+              nightlife. Blend of Portuguese heritage, churches, and seafood
+              culture.
+            </p>
+            <a href="./goa.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Andaman -->
+        <div class="destination-card" data-region="east">
+          <div class="card-image">
+            <img src="./images/ANDAMAN-NICOBAR.jpg" alt="Andaman Islands" />
+          </div>
+          <div class="card-content">
+            <h3>Andaman Islands</h3>
+            <p>
+              The Andaman Islands are known for turquoise waters and coral
+              reefs. Perfect for scuba diving, snorkeling, and exploring
+              tropical beauty.
+            </p>
+            <a href="./Andaman.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Lakshadweep -->
+        <div class="destination-card" data-region="west">
+          <div class="card-image">
+            <img src="images/LAKSHADWEEP.jpg" alt="Lakshadweep" />
+          </div>
+          <div class="card-content">
+            <h3>Lakshadweep</h3>
+            <p>
+              Lakshadweep is an archipelago of pristine islands and lagoons.
+              Ideal for water sports, marine life exploration, and peaceful
+              escapes.
+            </p>
+            <a href="./Lakshadweep.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Pondicherry -->
+        <div class="destination-card" data-region="south">
+          <div class="card-image">
+            <img src="images/PONDICHERRY.jpg" alt="Pondicherry" />
+          </div>
+          <div class="card-content">
+            <h3>Pondicherry</h3>
+            <p>
+              Pondicherry blends French colonial charm with tranquil beaches.
+              Offers colorful streets, ashrams, and seaside cafés.
+            </p>
+            <a href="./Pondicherry.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Gokarna -->
+        <div class="destination-card" data-region="west">
+          <div class="card-image">
+            <img src="images/GOKARNA.png" alt="Gokarna" />
+          </div>
+          <div class="card-content">
+            <h3>Gokarna</h3>
+            <p>
+              Gokarna is a small coastal town in Karnataka, known for its
+              laid-back beaches and temples. A popular destination for pilgrims
+              and beach lovers alike.
+            </p>
+            <a href="./Gokarna.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Diu -->
+        <div class="destination-card" data-region="west">
+          <div class="card-image">
+            <img src="images/DIU.jpg" alt="Diu" />
+          </div>
+          <div class="card-content">
+            <h3>Diu</h3>
+            <p>
+              Diu is a coastal town with Portuguese forts and sandy beaches.
+              Known for water sports, history, and relaxed seaside vibe.
+            </p>
+            <a href="./Diu.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Dhanushkodi Beach -->
+        <div class="destination-card" data-region="south">
+          <div class="card-image">
+            <img src="./images/DHANUSHKODI.jpg" alt="Dhanushkodi Beach" />
+          </div>
+          <div class="card-content">
+            <h3>Dhanushkodi Beach</h3>
+            <p>
+              Dhanushkodi Beach in Tamil Nadu is known as the "Ghost Town" by
+              the sea. A mystical stretch where the Bay of Bengal meets the
+              Indian Ocean.
+            </p>
+            <a href="./Dhanushkodi.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Alappuzha Beach -->
+        <div class="destination-card" data-region="south">
+          <div class="card-image">
+            <img src="./images/ALAPPUZHA.jpg" alt="Alappuzha Beach" />
+          </div>
+          <div class="card-content">
+            <h3>Alappuzha Beach</h3>
+            <p>
+              Alappuzha Beach in Kerala, also called Alleppey Beach, is famous
+              for its scenic beauty, historic pier, and houseboat experiences
+              nearby.
+            </p>
+            <a href="./Alappuzha.html" class="btn">Learn More</a>
+          </div>
+        </div>
+      </div>
+      <br />
+
+      <!-- Hill Stations -->
+      <h3 class="category-title">🏔️ Hill Stations</h3>
+      <br />
+      <div class="destinations-grid">
+        <!-- Himalayan Peaks -->
+        <div class="destination-card" data-region="north">
+          <div class="card-image">
+            <img
+              src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/a8812344-5800-4bd9-b135-8ecc7cda9830.png"
+              alt="Himalayan Peaks"
+            />
+          </div>
+          <div class="card-content">
+            <h3>Himalayan Peaks</h3>
+            <p>
+              The Himalayan Peaks offer breathtaking trekking and
+              mountaineering. Adventurers enjoy snow sports, monasteries, and
+              spiritual retreats.
+            </p>
+            <a href="./himalayan.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Darjeeling -->
+        <div class="destination-card" data-region="east">
+          <div class="card-image">
+            <img src="./images/DARJEELING.jpg" alt="Darjeeling" />
+          </div>
+          <div class="card-content">
+            <h3>Darjeeling</h3>
+            <p>
+              Darjeeling is renowned for tea plantations and Himalayan views.
+              The UNESCO toy train ride and Tiger Hill sunrise are highlights.
+            </p>
+            <a href="./Darjeeling.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Kashmir -->
+        <div class="destination-card" data-region="north">
+          <div class="card-image">
+            <img src="./images/KASHMEER VALLEY.jpg" alt="Kashmir Valley" />
+          </div>
+          <div class="card-content">
+            <h3>Kashmir Valley</h3>
+            <p>
+              Kashmir Valley is called 'Paradise on Earth'. Famous for Dal Lake
+              shikara rides, Mughal gardens, and snow peaks.
+            </p>
+            <a href="./Kashmir.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Leh Ladakh -->
+        <div class="destination-card" data-region="north">
+          <div class="card-image">
+            <img src="./images/LEH-LADAKH.jpg" alt="Leh Ladakh" />
+          </div>
+          <div class="card-content">
+            <h3>Leh-Ladakh</h3>
+            <p>
+              Leh-Ladakh is a high-altitude desert with monasteries and lakes.
+              Ideal for biking, trekking, and exploring Buddhist culture.
+            </p>
+            <a href="./Leh Ladakh.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Manali -->
+        <div class="destination-card" data-region="north">
+          <div class="card-image">
+            <img src="images/MANALI.jpg" alt="Manali" />
+          </div>
+          <div class="card-content">
+            <h3>Manali</h3>
+            <p>
+              Manali in Himachal Pradesh is a favorite hill station. Offers
+              adventure sports, snow activities, and scenic valleys.
+            </p>
+            <a href="./Manali.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Ooty -->
+        <div class="destination-card" data-region="south">
+          <div class="card-image">
+            <img src="images/OOTY.jpg" alt="Ooty" />
+          </div>
+          <div class="card-content">
+            <h3>Ooty</h3>
+            <p>
+              Ooty, the Queen of Nilgiris, is known for tea estates and cool
+              climate. Picturesque lakes, botanical gardens, and toy train rides
+              attract visitors.
+            </p>
+            <a href="./Ooty.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Nainital -->
+        <div class="destination-card" data-region="north">
+          <div class="card-image">
+            <img src="./images/NAINITAL.jpg" alt="Nainital" />
+          </div>
+          <div class="card-content">
+            <h3>Nainital</h3>
+            <p>
+              Nainital, set around a beautiful lake in Uttarakhand, is famous
+              for boating, Naina Devi Temple, and panoramic Himalayan views.
+            </p>
+            <a href="./Nainital.html" class="btn">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Mussoorie -->
+        <div class="destination-card" data-region="north">
+          <div class="card-image">
+            <img src="./images/MUSSOORIE.jpg" alt="Mussoorie" />
+          </div>
+          <div class="card-content">
+            <h3>Mussoorie</h3>
+            <p>
+              Mussoorie, the 'Queen of Hills', offers waterfalls, colonial
+              charm, and stunning views of the Doon Valley and Himalayan peaks.
+            </p>
+            <a href="./Mussoorie.html" class="btn">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 Incredible India | All Rights Reserved</p>
+    </footer>
+
+    <!-- Quiz JavaScript -->
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+  // ---------------- Search Functionality ----------------
+  const searchInput = document.getElementById("searchInput");
+  const destinationCards = document.querySelectorAll(".destination-card");
+  const noResults = document.getElementById("noResults");
+
+  searchInput.addEventListener("input", () => {
+    const query = searchInput.value.toLowerCase().trim();
+    let found = false;
+
+    destinationCards.forEach((card) => {
+      // Combine all searchable text (title + description + any other text in card)
+      const text = card.textContent.toLowerCase();
+
+      if (text.includes(query)) {
+        card.style.display = ""; // default display (grid/flex)
+        found = true;
+      } else {
+        card.style.display = "none";
+      }
+    });
+
+    noResults.style.display = found ? "none" : "block";
+  });
+  // ---------------- Region Filter Functionality ----------------
+  const regionFilter = document.getElementById("regionFilter");
+  regionFilter.addEventListener("change", () => {
+    const selectedRegion = regionFilter.value; // "north", "south", "east", "west", "all"
+    let anyVisible = false;
+
+    destinationCards.forEach((card) => {
+      const cardRegion = card.getAttribute("data-region");
+
+      // If "all" is selected, show all cards
+      if (selectedRegion === "all" || selectedRegion === cardRegion) {
+        card.style.display = "";
+        anyVisible = true;
+      } else {
+        card.style.display = "none";
+      }
+    });
+
+    noResults.style.display = anyVisible ? "none" : "block";
+  });
+  // ---------------- Dark Mode Toggle ----------------
+  const toggleSwitch = document.getElementById("darkModeSwitch");
+  const body = document.body;
+
+  // Load saved theme preference
+  const savedTheme = localStorage.getItem("theme");
+  if (savedTheme === "dark") {
+    body.classList.add("dark-mode");
+    toggleSwitch.checked = true;
+  }
+
+  // Handle toggle change
+  toggleSwitch.addEventListener("change", () => {
+    if (toggleSwitch.checked) {
+      body.classList.add("dark-mode");
+      localStorage.setItem("theme", "dark");
+    } else {
+      body.classList.remove("dark-mode");
+      localStorage.setItem("theme", "light");
+    }
+  });
+
+  // ---------------- Gallery Modal ----------------
+  const galleryItems = document.querySelectorAll(".gallery-item img");
+  const modal = document.getElementById("imageModal");
+  const modalImg = document.getElementById("modalImg");
+  const modalCaption = document.getElementById("modalCaption");
+  const closeBtn = modal.querySelector(".close");
+
+  galleryItems.forEach((img) => {
+    img.addEventListener("click", () => {
+      modal.style.display = "block";
+      modalImg.src = img.src;
+      modalCaption.textContent = img.alt;
+    });
+  });
+
+  closeBtn.addEventListener("click", () => {
+    modal.style.display = "none";
+  });
+
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) {
+      modal.style.display = "none";
+    }
+  });
+});
+</script>
+<script src="./theme.js"></script>
+  </body>
+</html>

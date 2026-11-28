@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hawa Mahal - Incredible India</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <style>
+        /* Reset and base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+            background: url("https://upload.wikimedia.org/wikipedia/commons/1/1e/Hawa_Mahal_in_Jaipur.jpg") no-repeat center center fixed;
+            background-size: cover;
+            display: flex;
+            flex-direction: column;
+            margin: 0; 
+            padding: 0;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-text {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: #FF9933;
+        }
+
+        .logo-text span {
+            color: #138808;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 2rem;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #FF9933;
+        }
+
+        /* Main Content Styles */
+        .hawa-content {
+            padding: 5rem 10%;
+            background-color: #fff;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #FF9933;
+            font-size: 2.2rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: #138808;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .content-text h3 {
+            color: #138808;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .content-text p, .content-text ul {
+            margin-bottom: 1rem;
+        }
+
+        .content-text ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+
+        .content-image img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 10px;
+            object-fit: cover;
+            height: 200px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #FF9933;
+            color: white;
+            padding: 0.8rem 2rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #e68a2e;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 3rem 10% 2rem;
+            text-align: center;
+        }
+
+        .copyright {
+            padding-top: 2rem;
+            border-top: 1px solid #555;
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .nav-container {
+                flex-direction: column;
+                padding: 1rem 5%;
+            }
+            
+            nav ul {
+                margin-top: 1rem;
+            }
+            
+            nav ul li {
+                margin-left: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            nav ul li {
+                margin: 0.5rem;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <h1 class="logo-text">Incredible <span>India</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#destinations">Destinations</a></li>
+                    <li><a href="index.html#culture">Culture</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hawa Mahal Details Section -->
+    <section class="hawa-content">
+        <h2 class="section-title">Hawa Mahal</h2>
+        <div class="content-grid">
+            <div class="content-text">
+                <h3>Introduction</h3>
+                <p>The Hawa Mahal, also known as the "Palace of Winds", is an iconic five-story palace located in Jaipur, Rajasthan. Built in 1799 by Maharaja Sawai Pratap Singh, its unique façade with 953 small windows allowed royal women to observe street life while maintaining privacy. This red and pink sandstone marvel is a symbol of Rajasthan's rich heritage and architecture.</p>
+                
+                <h3>Highlights</h3>
+                <ul>
+                    <li><strong>Architecture:</strong> Red and pink sandstone with intricate latticework.</li>
+                    <li><strong>Windows:</strong> 953 jharokhas (windows) designed for air circulation.</li>
+                    <li><strong>Views:</strong> Offers stunning views of City Palace and Jaipur streets.</li>
+                    <li><strong>Symbolism:</strong> Represents Rajputana architectural excellence.</li>
+                    <li><strong>Photography:</strong> Famous for its symmetrical and aesthetic façade.</li>
+                </ul>
+
+                <h3>Activities</h3>
+                <p>Visitors can enjoy:</p>
+                <ul>
+                    <li>Exploring the palace interiors and courtyards.</li>
+                    <li>Climbing to the top for panoramic city views.</li>
+                    <li>Photography of the unique façade and architecture.</li>
+                    <li>Learning about Jaipur’s royal history and culture.</li>
+                    <li>Shopping nearby traditional Rajasthani crafts and souvenirs.</li>
+                </ul>
+
+                <h3>Best Time to Visit</h3>
+                <p>The ideal time to visit Hawa Mahal is from <strong>October to March</strong> when Jaipur enjoys pleasant weather for sightseeing.</p>
+
+                <h3>Getting There</h3>
+                <ul>
+                    <li><strong>By Air:</strong> Jaipur International Airport is around 13 km away.</li>
+                    <li><strong>By Train:</strong> Jaipur Junction is well connected to major cities.</li>
+                    <li><strong>By Road:</strong> Easily reachable via taxis, buses, or rental vehicles.</li>
+                </ul>
+
+                <h3>Travel Tips</h3>
+                <ul>
+                    <li>Carry water and wear comfortable shoes for walking.</li>
+                    <li>Respect heritage rules and avoid touching delicate carvings.</li>
+                    <li>Hire a local guide to understand historical significance.</li>
+                    <li>Best to visit early morning or late afternoon for photography.</li>
+                </ul>
+
+                <h3>Interesting Facts</h3>
+                <ul>
+                    <li>Hawa Mahal’s design allows cool breeze to flow, keeping it airy in summer.</li>
+                    <li>It was built primarily for the royal women to observe street life unseen.</li>
+                    <li>The palace resembles the crown of Lord Krishna.</li>
+                    <li>Hawa Mahal is part of the City Palace complex and Jaipur’s rich heritage circuit.</li>
+                </ul>
+
+                <a href="https://rajasthantourism.gov.in/destinations/jaipur/hawa-mahal" target="_blank" class="btn">Official Website</a>
+            </div>
+             <div class="content-image">
+                <img src="./images/HAWA MAHEL.jpeg" alt="Hawa Mahal in Jaipur">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="copyright">
+            <p>© 2025 Incredible India. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="./theme.js"></script>
+</body>
+</html>

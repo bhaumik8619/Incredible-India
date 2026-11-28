@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhanushkodi Beach - Incredible India</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <style>
+        /* Reset and base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+            background: url("https://upload.wikimedia.org/wikipedia/commons/1/12/Dhanushkodi_beach.jpg") no-repeat center center fixed;
+            background-size: cover;
+            display: flex;
+            flex-direction: column;
+            margin: 0; 
+            padding: 0;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-text {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: #FF9933;
+        }
+
+        .logo-text span {
+            color: #138808;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 2rem;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #FF9933;
+        }
+
+        /* Main Content Styles */
+        .dhanushkodi-content {
+            padding: 5rem 10%;
+            background-color: #fff;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #FF9933;
+            font-size: 2.2rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: #138808;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .content-text h3 {
+            color: #138808;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .content-text p, .content-text ul {
+            margin-bottom: 1rem;
+        }
+
+        .content-text ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+
+        .content-image img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #FF9933;
+            color: white;
+            padding: 0.8rem 2rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #e68a2e;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 3rem 10% 2rem;
+            text-align: center;
+        }
+
+        .copyright {
+            padding-top: 2rem;
+            border-top: 1px solid #555;
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .nav-container {
+                flex-direction: column;
+                padding: 1rem 5%;
+            }
+            
+            nav ul {
+                margin-top: 1rem;
+            }
+            
+            nav ul li {
+                margin-left: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            nav ul li {
+                margin: 0.5rem;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <h1 class="logo-text">Incredible <span>India</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#destinations">Destinations</a></li>
+                    <li><a href="index.html#culture">Culture</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Dhanushkodi Beach Details Section -->
+    <section class="dhanushkodi-content">
+        <h2 class="section-title">Dhanushkodi Beach</h2>
+        <div class="content-grid">
+            <div class="content-text">
+                <h3>Introduction</h3>
+                <p>Dhanushkodi Beach, located at the southeastern tip of Rameswaram in Tamil Nadu, is a ghost town beach known for its serene beauty and historical significance. The town was devastated by a cyclone in 1964, leaving ruins that give it an eerie charm. The beach offers spectacular views of the Bay of Bengal and the confluence of the Indian Ocean.</p>
+                
+                <h3>Highlights</h3>
+                <ul>
+                    <li><strong>Ghost Town:</strong> Ruins of the old town that was destroyed by the 1964 cyclone.</li>
+                    <li><strong>Ram Setu:</strong> The legendary bridge connecting India to Sri Lanka is visible from the beach.</li>
+                    <li><strong>Sunrise & Sunset:</strong> Stunning views of sunrise over the ocean and sunset over the Gulf of Mannar.</li>
+                    <li><strong>Seaside Walks:</strong> Long stretches of white sand perfect for peaceful walks.</li>
+                    <li><strong>Photography:</strong> Scenic beauty with ruins and ocean landscapes for photography enthusiasts.</li>
+                </ul>
+
+                <h3>Activities</h3>
+                <p>Visitors can enjoy:</p>
+                <ul>
+                    <li>Exploring the ruins of old Dhanushkodi town.</li>
+                    <li>Walking along the pristine coastline and observing marine life.</li>
+                    <li>Watching the sunrise and sunset at the tip of India.</li>
+                    <li>Bird watching and coastal photography.</li>
+                    <li>Visiting nearby temples and landmarks in Rameswaram.</li>
+                </ul>
+
+                <h3>Best Time to Visit</h3>
+                <p>The best time to visit Dhanushkodi Beach is from <strong>October to March</strong>, when the weather is pleasant and ideal for sightseeing.</p>
+
+                <h3>Getting There</h3>
+                <ul>
+                    <li><strong>By Air:</strong> Madurai Airport is the nearest airport, about 170 km away.</li>
+                    <li><strong>By Train:</strong> Rameswaram Railway Station is the closest station.</li>
+                    <li><strong>By Road:</strong> Well connected by buses and taxis from Rameswaram town.</li>
+                </ul>
+
+                <h3>Travel Tips</h3>
+                <ul>
+                    <li>Carry sunscreen, hats, and water bottles.</li>
+                    <li>Wear comfortable shoes for walking on sand and exploring ruins.</li>
+                    <li>Respect the historical ruins and avoid littering.</li>
+                    <li>Visit early in the morning or late afternoon for the best lighting for photography.</li>
+                </ul>
+
+                <h3>Interesting Facts</h3>
+                <ul>
+                    <li>Dhanushkodi is called the “end of the land” in India as it’s the tip of Rameswaram Island.</li>
+                    <li>The 1964 cyclone completely destroyed the town, leaving only ruins.</li>
+                    <li>The beach is known for its calm and relatively untouched natural beauty.</li>
+                    <li>It is a popular spot for spiritual and nature tourism combined.</li>
+                </ul>
+
+                <a href="https://www.tamilnadutourism.tn.gov.in/dhanushkodi" target="_blank" class="btn">Official Website</a>
+            </div>
+             <div class="content-image">
+                <img src="./images/DHANUSHKODI.jpg" alt="Dhanushkodi Beach">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="copyright">
+            <p>© 2025 Incredible India. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="./theme.js"></script>
+</body>
+</html>
